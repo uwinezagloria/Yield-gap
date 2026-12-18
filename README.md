@@ -131,10 +131,6 @@ methodology, technical innovation, usability and design, tangible impact.
 - Uwineza Gloria ([@uwinezagloria](https://github.com/uwinezagloria))
 - Patrick Straton MBABAZI ([@PAZZO123](https://github.com/PAZZO123))
 
-Student cards (University of Rwanda, College of Science and Technology), shared at the
-organisers' request: [Uwineza Gloria](docs/student-cards/Uwineza_Gloria_student_card.jpeg) ·
-[Patrick Straton MBABAZI](docs/student-cards/Patrick_Straton_MBABAZI_student_card.jpeg)
-
 ## AI use and intellectual property
 
 AI tools were used as assistants; the details are in [docs/AI_USE.md](docs/AI_USE.md), as the
