@@ -1,0 +1,5394 @@
+{
+ "n": 698,
+ "seed": 2025,
+ "bootstrap": 5000,
+ "models": {
+  "national mean": {
+   "MAE": 0.15621795559743623,
+   "MSE": 0.04644057548699219,
+   "RMSE": 0.21550075518891387,
+   "R2_within": -0.1052238227340454,
+   "MAE_ci": [
+    0.14143088439573967,
+    0.1722666634172418
+   ],
+   "median_abs_pct_error": 11.165544929988952,
+   "reduction_pct": 0.0,
+   "reduction_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "province mean": {
+   "MAE": 0.15123738607707485,
+   "MSE": 0.04231322378140194,
+   "RMSE": 0.20570178361259278,
+   "R2_within": -0.0069983511074496185,
+   "MAE_ci": [
+    0.14118822412946666,
+    0.16178706980438096
+   ],
+   "median_abs_pct_error": 11.308793539399437,
+   "reduction_pct": 3.188218346165017,
+   "reduction_ci": [
+    -3.2826650870669134,
+    9.143287071910247
+   ],
+   "districts_better": 15,
+   "wilcoxon_p": 0.3598779272288084
+  },
+  "KNN location only": {
+   "MAE": 0.1483195700158025,
+   "MSE": 0.04093913254128692,
+   "RMSE": 0.20233421001226393,
+   "R2_within": 0.025703189673643045,
+   "MAE_ci": [
+    0.1355202514852016,
+    0.1607935857904761
+   ],
+   "median_abs_pct_error": 10.951241492049647,
+   "reduction_pct": 5.056003678595921,
+   "reduction_ci": [
+    -0.38704457212829335,
+    10.194214874199675
+   ],
+   "districts_better": 20,
+   "wilcoxon_p": 0.05768792890012264,
+   "settings_chosen": {
+    "k=5, location": 4,
+    "k=6, location": 20,
+    "k=8, location": 6
+   }
+  },
+  "KNN crop mix only": {
+   "MAE": 0.14723860043960102,
+   "MSE": 0.039515807568082296,
+   "RMSE": 0.19878583341898964,
+   "R2_within": 0.05957642770702343,
+   "MAE_ci": [
+    0.13554574986315515,
+    0.1588814203895211
+   ],
+   "median_abs_pct_error": 11.270130130021755,
+   "reduction_pct": 5.747966117911851,
+   "reduction_ci": [
+    0.08746487850004872,
+    10.974854920899544
+   ],
+   "districts_better": 18,
+   "wilcoxon_p": 0.07324407435953617,
+   "settings_chosen": {
+    "k=4, mix": 14,
+    "k=5, mix": 16
+   }
+  },
+  "KNN unscaled": {
+   "MAE": 0.14672359275512792,
+   "MSE": 0.04045223404115955,
+   "RMSE": 0.2011274074838125,
+   "R2_within": 0.037290725270504366,
+   "MAE_ci": [
+    0.13501804687913738,
+    0.1587200052251014
+   ],
+   "median_abs_pct_error": 10.886595621047052,
+   "reduction_pct": 6.077638646593664,
+   "reduction_ci": [
+    1.6379823534634694,
+    9.969386031240507
+   ],
+   "districts_better": 19,
+   "wilcoxon_p": 0.013663241639733315,
+   "settings_chosen": {
+    "k=5, unscaled": 9,
+    "k=6, unscaled": 15,
+    "k=8, unscaled": 6
+   }
+  },
+  "KNN proposed": {
+   "MAE": 0.14506689348842364,
+   "MSE": 0.039387416930373176,
+   "RMSE": 0.19846263358721505,
+   "R2_within": 0.06263195382667452,
+   "MAE_ci": [
+    0.13153473176858035,
+    0.1576134656287225
+   ],
+   "median_abs_pct_error": 10.724701406921467,
+   "reduction_pct": 7.138143670083719,
+   "reduction_ci": [
+    1.1408932352385261,
+    12.572766959655633
+   ],
+   "districts_better": 20,
+   "wilcoxon_p": 0.012047622352838516,
+   "settings_chosen": {
+    "k=3, 2.0": 1,
+    "k=4, 0.0": 1,
+    "k=4, 1.0": 22,
+    "k=5, 2.0": 6
+   }
+  }
+ },
+ "by_crop": {
+  "Maize": {
+   "n": 60,
+   "mae_knn": 0.14706011358135368,
+   "mae_national": 0.14846313069505337
+  },
+  "Sorghum": {
+   "n": 37,
+   "mae_knn": 0.172622462462264,
+   "mae_national": 0.16584437708025818
+  },
+  "Paddy rice": {
+   "n": 30,
+   "mae_knn": 0.12724476158045886,
+   "mae_national": 0.11586539781366276
+  },
+  "Wheat": {
+   "n": 6,
+   "mae_knn": 0.3442230471425349,
+   "mae_national": 0.3169157196113554
+  },
+  "Cassava": {
+   "n": 50,
+   "mae_knn": 0.11021736382706358,
+   "mae_national": 0.11365962542946327
+  },
+  "Sweet potato": {
+   "n": 58,
+   "mae_knn": 0.11999254053818313,
+   "mae_national": 0.1257514578228828
+  },
+  "Irish potato": {
+   "n": 47,
+   "mae_knn": 0.19485845687021838,
+   "mae_national": 0.30385443016301755
+  },
+  "Yams & taro": {
+   "n": 33,
+   "mae_knn": 0.17970124979001445,
+   "mae_national": 0.22853715227384758
+  },
+  "Cooking banana": {
+   "n": 53,
+   "mae_knn": 0.13818963537939455,
+   "mae_national": 0.15730024763937683
+  },
+  "Dessert banana": {
+   "n": 47,
+   "mae_knn": 0.1262159458215879,
+   "mae_national": 0.1207813065636773
+  },
+  "Banana for beer": {
+   "n": 59,
+   "mae_knn": 0.10019432403342442,
+   "mae_national": 0.08611046536527793
+  },
+  "Bush bean": {
+   "n": 59,
+   "mae_knn": 0.10089088883210884,
+   "mae_national": 0.10905804434810794
+  },
+  "Climbing bean": {
+   "n": 53,
+   "mae_knn": 0.15425818621122867,
+   "mae_national": 0.17702755407751425
+  },
+  "Pea": {
+   "n": 29,
+   "mae_knn": 0.16992574602533825,
+   "mae_national": 0.1861791138712359
+  },
+  "Groundnut": {
+   "n": 28,
+   "mae_knn": 0.17142921448973975,
+   "mae_national": 0.15860704635129394
+  },
+  "Soybean": {
+   "n": 49,
+   "mae_knn": 0.19552392127950108,
+   "mae_national": 0.1850605779730746
+  }
+ },
+ "by_district": {
+  "Nyarugenge": {
+   "mae_knn": 0.15329926571946367,
+   "mae_national": 0.16582099418898277
+  },
+  "Gasabo": {
+   "mae_knn": 0.10638649031630204,
+   "mae_national": 0.09931350451150185
+  },
+  "Kicukiro": {
+   "mae_knn": 0.1123168195840622,
+   "mae_national": 0.12796295372540112
+  },
+  "Nyanza": {
+   "mae_knn": 0.1356790721896988,
+   "mae_national": 0.1628964853605554
+  },
+  "Gisagara": {
+   "mae_knn": 0.15779417910166244,
+   "mae_national": 0.15144896082107262
+  },
+  "Nyaruguru": {
+   "mae_knn": 0.18027417113503796,
+   "mae_national": 0.1698039996508882
+  },
+  "Huye": {
+   "mae_knn": 0.09402521223254935,
+   "mae_national": 0.10218143153432284
+  },
+  "Nyamagabe": {
+   "mae_knn": 0.15709094243974508,
+   "mae_national": 0.1741108504353012
+  },
+  "Ruhango": {
+   "mae_knn": 0.15328343231798902,
+   "mae_national": 0.18234393291193363
+  },
+  "Muhanga": {
+   "mae_knn": 0.20532067757592293,
+   "mae_national": 0.14876416567317877
+  },
+  "Kamonyi": {
+   "mae_knn": 0.16952211185030336,
+   "mae_national": 0.16203001019244795
+  },
+  "Karongi": {
+   "mae_knn": 0.13865084540034192,
+   "mae_national": 0.15056721046601218
+  },
+  "Rutsiro": {
+   "mae_knn": 0.06667008192787564,
+   "mae_national": 0.09229049308947956
+  },
+  "Rubavu": {
+   "mae_knn": 0.15763211800795784,
+   "mae_national": 0.18178915489856884
+  },
+  "Nyabihu": {
+   "mae_knn": 0.16538420254619698,
+   "mae_national": 0.23623337145095752
+  },
+  "Ngororero": {
+   "mae_knn": 0.14780021393043408,
+   "mae_national": 0.12664200003896167
+  },
+  "Rusizi": {
+   "mae_knn": 0.17468595966985542,
+   "mae_national": 0.15265448928328715
+  },
+  "Nyamasheke": {
+   "mae_knn": 0.08984300582550293,
+   "mae_national": 0.08656137737008489
+  },
+  "Rulindo": {
+   "mae_knn": 0.08950867946920461,
+   "mae_national": 0.10353311381158026
+  },
+  "Gakenke": {
+   "mae_knn": 0.10236707524838017,
+   "mae_national": 0.11602313567240856
+  },
+  "Musanze": {
+   "mae_knn": 0.18896903436393006,
+   "mae_national": 0.24441540960228958
+  },
+  "Burera": {
+   "mae_knn": 0.12507532360697782,
+   "mae_national": 0.20671275894610103
+  },
+  "Gicumbi": {
+   "mae_knn": 0.12262001637795047,
+   "mae_national": 0.13792004116503095
+  },
+  "Rwamagana": {
+   "mae_knn": 0.10694829523039953,
+   "mae_national": 0.12566719883713298
+  },
+  "Nyagatare": {
+   "mae_knn": 0.16664452238924302,
+   "mae_national": 0.19734001966082038
+  },
+  "Gatsibo": {
+   "mae_knn": 0.15804443668166943,
+   "mae_national": 0.14338002536518601
+  },
+  "Kayonza": {
+   "mae_knn": 0.1625080944044471,
+   "mae_national": 0.1957555487042697
+  },
+  "Kirehe": {
+   "mae_knn": 0.2100427981615423,
+   "mae_national": 0.24490867917033438
+  },
+  "Ngoma": {
+   "mae_knn": 0.1493500498611941,
+   "mae_national": 0.12183356188707185
+  },
+  "Bugesera": {
+   "mae_knn": 0.17502936805015207,
+   "mae_national": 0.19538664066358738
+  }
+ },
+ "cases": [
+  [
+   "A",
+   "Maize",
+   "Nyarugenge",
+   7.1987,
+   7.4347
+  ],
+  [
+   "A",
+   "Maize",
+   "Gasabo",
+   7.3662,
+   7.4275
+  ],
+  [
+   "A",
+   "Maize",
+   "Kicukiro",
+   7.3515,
+   7.4884
+  ],
+  [
+   "A",
+   "Maize",
+   "Nyanza",
+   7.5324,
+   7.3914
+  ],
+  [
+   "A",
+   "Maize",
+   "Gisagara",
+   7.5666,
+   7.4553
+  ],
+  [
+   "A",
+   "Maize",
+   "Nyaruguru",
+   7.517,
+   7.3617
+  ],
+  [
+   "A",
+   "Maize",
+   "Huye",
+   7.5136,
+   7.4762
+  ],
+  [
+   "A",
+   "Maize",
+   "Nyamagabe",
+   7.3567,
+   7.3673
+  ],
+  [
+   "A",
+   "Maize",
+   "Ruhango",
+   7.2459,
+   7.4776
+  ],
+  [
+   "A",
+   "Maize",
+   "Muhanga",
+   7.6239,
+   7.3045
+  ],
+  [
+   "A",
+   "Maize",
+   "Kamonyi",
+   7.4399,
+   7.4145
+  ],
+  [
+   "A",
+   "Maize",
+   "Karongi",
+   7.3035,
+   7.3741
+  ],
+  [
+   "A",
+   "Maize",
+   "Rutsiro",
+   7.2938,
+   7.3203
+  ],
+  [
+   "A",
+   "Maize",
+   "Rubavu",
+   7.462,
+   7.481
+  ],
+  [
+   "A",
+   "Maize",
+   "Nyabihu",
+   7.4334,
+   7.5088
+  ],
+  [
+   "A",
+   "Maize",
+   "Ngororero",
+   7.2086,
+   7.4136
+  ],
+  [
+   "A",
+   "Maize",
+   "Rusizi",
+   7.59,
+   7.464
+  ],
+  [
+   "A",
+   "Maize",
+   "Nyamasheke",
+   7.4245,
+   7.4413
+  ],
+  [
+   "A",
+   "Maize",
+   "Rulindo",
+   7.5818,
+   7.3276
+  ],
+  [
+   "A",
+   "Maize",
+   "Gakenke",
+   7.4122,
+   7.3469
+  ],
+  [
+   "A",
+   "Maize",
+   "Musanze",
+   7.5522,
+   7.485
+  ],
+  [
+   "A",
+   "Maize",
+   "Burera",
+   7.6483,
+   7.4658
+  ],
+  [
+   "A",
+   "Maize",
+   "Gicumbi",
+   7.2996,
+   7.505
+  ],
+  [
+   "A",
+   "Maize",
+   "Rwamagana",
+   7.4392,
+   7.4506
+  ],
+  [
+   "A",
+   "Maize",
+   "Nyagatare",
+   7.9496,
+   7.6248
+  ],
+  [
+   "A",
+   "Maize",
+   "Gatsibo",
+   7.5183,
+   7.605
+  ],
+  [
+   "A",
+   "Maize",
+   "Kayonza",
+   7.5627,
+   7.7215
+  ],
+  [
+   "A",
+   "Maize",
+   "Kirehe",
+   7.8519,
+   7.5216
+  ],
+  [
+   "A",
+   "Maize",
+   "Ngoma",
+   7.5663,
+   7.6179
+  ],
+  [
+   "A",
+   "Maize",
+   "Bugesera",
+   7.3845,
+   7.4529
+  ],
+  [
+   "A",
+   "Sorghum",
+   "Nyanza",
+   6.9367,
+   7.1419
+  ],
+  [
+   "A",
+   "Sorghum",
+   "Gisagara",
+   6.7341,
+   7.1926
+  ],
+  [
+   "A",
+   "Sorghum",
+   "Nyabihu",
+   6.7314,
+   7.2391
+  ],
+  [
+   "A",
+   "Sorghum",
+   "Ngororero",
+   7.137,
+   7.0561
+  ],
+  [
+   "A",
+   "Sorghum",
+   "Rusizi",
+   7.1828,
+   7.0508
+  ],
+  [
+   "A",
+   "Sorghum",
+   "Musanze",
+   7.3565,
+   7.1007
+  ],
+  [
+   "A",
+   "Sorghum",
+   "Burera",
+   7.5655,
+   7.0589
+  ],
+  [
+   "A",
+   "Sorghum",
+   "Gicumbi",
+   7.1999,
+   7.1976
+  ],
+  [
+   "A",
+   "Sorghum",
+   "Nyagatare",
+   7.3944,
+   7.1407
+  ],
+  [
+   "A",
+   "Sorghum",
+   "Gatsibo",
+   6.8695,
+   7.2719
+  ],
+  [
+   "A",
+   "Sorghum",
+   "Kayonza",
+   7.1608,
+   7.1991
+  ],
+  [
+   "A",
+   "Sorghum",
+   "Kirehe",
+   7.0425,
+   7.2287
+  ],
+  [
+   "A",
+   "Sorghum",
+   "Ngoma",
+   7.4899,
+   7.0243
+  ],
+  [
+   "A",
+   "Sorghum",
+   "Bugesera",
+   7.0249,
+   7.1575
+  ],
+  [
+   "A",
+   "Paddy rice",
+   "Gasabo",
+   8.3394,
+   8.3796
+  ],
+  [
+   "A",
+   "Paddy rice",
+   "Nyanza",
+   8.3578,
+   8.4171
+  ],
+  [
+   "A",
+   "Paddy rice",
+   "Gisagara",
+   8.0591,
+   8.3572
+  ],
+  [
+   "A",
+   "Paddy rice",
+   "Huye",
+   8.3372,
+   8.3318
+  ],
+  [
+   "A",
+   "Paddy rice",
+   "Ruhango",
+   8.4211,
+   8.3992
+  ],
+  [
+   "A",
+   "Paddy rice",
+   "Kamonyi",
+   8.5708,
+   8.3639
+  ],
+  [
+   "A",
+   "Paddy rice",
+   "Rusizi",
+   8.3943,
+   8.2713
+  ],
+  [
+   "A",
+   "Paddy rice",
+   "Nyamasheke",
+   8.331,
+   8.3776
+  ],
+  [
+   "A",
+   "Paddy rice",
+   "Rwamagana",
+   8.2805,
+   8.3375
+  ],
+  [
+   "A",
+   "Paddy rice",
+   "Nyagatare",
+   8.3543,
+   8.2796
+  ],
+  [
+   "A",
+   "Paddy rice",
+   "Gatsibo",
+   8.3772,
+   8.2554
+  ],
+  [
+   "A",
+   "Paddy rice",
+   "Kayonza",
+   8.1076,
+   8.3412
+  ],
+  [
+   "A",
+   "Paddy rice",
+   "Kirehe",
+   8.3216,
+   8.2693
+  ],
+  [
+   "A",
+   "Paddy rice",
+   "Ngoma",
+   8.3117,
+   8.2366
+  ],
+  [
+   "A",
+   "Paddy rice",
+   "Bugesera",
+   8.5896,
+   8.3756
+  ],
+  [
+   "A",
+   "Cassava",
+   "Gasabo",
+   9.4489,
+   9.4759
+  ],
+  [
+   "A",
+   "Cassava",
+   "Nyanza",
+   9.5681,
+   9.5785
+  ],
+  [
+   "A",
+   "Cassava",
+   "Gisagara",
+   9.5143,
+   9.5408
+  ],
+  [
+   "A",
+   "Cassava",
+   "Nyaruguru",
+   9.448,
+   9.4953
+  ],
+  [
+   "A",
+   "Cassava",
+   "Huye",
+   9.5911,
+   9.5317
+  ],
+  [
+   "A",
+   "Cassava",
+   "Nyamagabe",
+   9.5381,
+   9.3897
+  ],
+  [
+   "A",
+   "Cassava",
+   "Ruhango",
+   9.6785,
+   9.5337
+  ],
+  [
+   "A",
+   "Cassava",
+   "Muhanga",
+   9.6692,
+   9.3457
+  ],
+  [
+   "A",
+   "Cassava",
+   "Kamonyi",
+   9.5953,
+   9.5717
+  ],
+  [
+   "A",
+   "Cassava",
+   "Karongi",
+   8.9996,
+   9.4401
+  ],
+  [
+   "A",
+   "Cassava",
+   "Nyabihu",
+   9.0962,
+   9.4908
+  ],
+  [
+   "A",
+   "Cassava",
+   "Ngororero",
+   9.5295,
+   9.3471
+  ],
+  [
+   "A",
+   "Cassava",
+   "Rusizi",
+   9.5549,
+   9.5135
+  ],
+  [
+   "A",
+   "Cassava",
+   "Nyamasheke",
+   9.3805,
+   9.3722
+  ],
+  [
+   "A",
+   "Cassava",
+   "Rulindo",
+   9.3774,
+   9.3974
+  ],
+  [
+   "A",
+   "Cassava",
+   "Gakenke",
+   9.4731,
+   9.3612
+  ],
+  [
+   "A",
+   "Cassava",
+   "Gicumbi",
+   9.536,
+   9.3853
+  ],
+  [
+   "A",
+   "Cassava",
+   "Rwamagana",
+   9.4949,
+   9.4932
+  ],
+  [
+   "A",
+   "Cassava",
+   "Nyagatare",
+   9.4902,
+   9.4787
+  ],
+  [
+   "A",
+   "Cassava",
+   "Gatsibo",
+   9.464,
+   9.4864
+  ],
+  [
+   "A",
+   "Cassava",
+   "Kayonza",
+   9.3907,
+   9.5036
+  ],
+  [
+   "A",
+   "Cassava",
+   "Kirehe",
+   9.6123,
+   9.4493
+  ],
+  [
+   "A",
+   "Cassava",
+   "Ngoma",
+   9.4477,
+   9.4993
+  ],
+  [
+   "A",
+   "Cassava",
+   "Bugesera",
+   9.4761,
+   9.4967
+  ],
+  [
+   "A",
+   "Sweet potato",
+   "Nyarugenge",
+   8.6854,
+   8.983
+  ],
+  [
+   "A",
+   "Sweet potato",
+   "Gasabo",
+   9.0403,
+   8.9167
+  ],
+  [
+   "A",
+   "Sweet potato",
+   "Kicukiro",
+   8.9698,
+   8.9921
+  ],
+  [
+   "A",
+   "Sweet potato",
+   "Nyanza",
+   8.8585,
+   8.9597
+  ],
+  [
+   "A",
+   "Sweet potato",
+   "Gisagara",
+   8.8311,
+   8.9812
+  ],
+  [
+   "A",
+   "Sweet potato",
+   "Nyaruguru",
+   9.2328,
+   9.053
+  ],
+  [
+   "A",
+   "Sweet potato",
+   "Huye",
+   9.039,
+   8.8729
+  ],
+  [
+   "A",
+   "Sweet potato",
+   "Nyamagabe",
+   9.1396,
+   9.1221
+  ],
+  [
+   "A",
+   "Sweet potato",
+   "Ruhango",
+   8.998,
+   8.8168
+  ],
+  [
+   "A",
+   "Sweet potato",
+   "Muhanga",
+   8.9477,
+   9.0946
+  ],
+  [
+   "A",
+   "Sweet potato",
+   "Kamonyi",
+   8.7616,
+   8.984
+  ],
+  [
+   "A",
+   "Sweet potato",
+   "Karongi",
+   9.2383,
+   9.0164
+  ],
+  [
+   "A",
+   "Sweet potato",
+   "Rutsiro",
+   9.1481,
+   9.0925
+  ],
+  [
+   "A",
+   "Sweet potato",
+   "Rubavu",
+   8.9324,
+   9.0429
+  ],
+  [
+   "A",
+   "Sweet potato",
+   "Nyabihu",
+   8.9998,
+   9.0618
+  ],
+  [
+   "A",
+   "Sweet potato",
+   "Ngororero",
+   8.9525,
+   9.0857
+  ],
+  [
+   "A",
+   "Sweet potato",
+   "Rusizi",
+   8.8757,
+   8.862
+  ],
+  [
+   "A",
+   "Sweet potato",
+   "Nyamasheke",
+   8.6081,
+   9.0923
+  ],
+  [
+   "A",
+   "Sweet potato",
+   "Rulindo",
+   8.9252,
+   9.0394
+  ],
+  [
+   "A",
+   "Sweet potato",
+   "Gakenke",
+   9.0398,
+   9.066
+  ],
+  [
+   "A",
+   "Sweet potato",
+   "Musanze",
+   9.1069,
+   9.0403
+  ],
+  [
+   "A",
+   "Sweet potato",
+   "Burera",
+   9.1497,
+   9.0318
+  ],
+  [
+   "A",
+   "Sweet potato",
+   "Gicumbi",
+   9.1946,
+   9.0536
+  ],
+  [
+   "A",
+   "Sweet potato",
+   "Rwamagana",
+   8.9967,
+   9.0293
+  ],
+  [
+   "A",
+   "Sweet potato",
+   "Nyagatare",
+   8.661,
+   8.9341
+  ],
+  [
+   "A",
+   "Sweet potato",
+   "Gatsibo",
+   9.1011,
+   8.908
+  ],
+  [
+   "A",
+   "Sweet potato",
+   "Kayonza",
+   8.8439,
+   8.8883
+  ],
+  [
+   "A",
+   "Sweet potato",
+   "Kirehe",
+   8.7851,
+   8.9869
+  ],
+  [
+   "A",
+   "Sweet potato",
+   "Ngoma",
+   9.0061,
+   8.8752
+  ],
+  [
+   "A",
+   "Sweet potato",
+   "Bugesera",
+   8.9967,
+   8.9512
+  ],
+  [
+   "A",
+   "Irish potato",
+   "Gasabo",
+   8.6464,
+   8.5445
+  ],
+  [
+   "A",
+   "Irish potato",
+   "Nyanza",
+   8.6235,
+   8.4166
+  ],
+  [
+   "A",
+   "Irish potato",
+   "Gisagara",
+   7.9626,
+   8.5604
+  ],
+  [
+   "A",
+   "Irish potato",
+   "Nyaruguru",
+   8.648,
+   8.8377
+  ],
+  [
+   "A",
+   "Irish potato",
+   "Huye",
+   8.3508,
+   8.3805
+  ],
+  [
+   "A",
+   "Irish potato",
+   "Nyamagabe",
+   8.9041,
+   8.6745
+  ],
+  [
+   "A",
+   "Irish potato",
+   "Muhanga",
+   8.2379,
+   8.7715
+  ],
+  [
+   "A",
+   "Irish potato",
+   "Kamonyi",
+   8.2894,
+   8.6092
+  ],
+  [
+   "A",
+   "Irish potato",
+   "Karongi",
+   8.8163,
+   8.7441
+  ],
+  [
+   "A",
+   "Irish potato",
+   "Rutsiro",
+   8.9252,
+   8.7662
+  ],
+  [
+   "A",
+   "Irish potato",
+   "Rubavu",
+   9.5052,
+   9.1156
+  ],
+  [
+   "A",
+   "Irish potato",
+   "Nyabihu",
+   9.4437,
+   9.1976
+  ],
+  [
+   "A",
+   "Irish potato",
+   "Ngororero",
+   8.6323,
+   8.7848
+  ],
+  [
+   "A",
+   "Irish potato",
+   "Rusizi",
+   8.6208,
+   8.3958
+  ],
+  [
+   "A",
+   "Irish potato",
+   "Rulindo",
+   8.7067,
+   8.8047
+  ],
+  [
+   "A",
+   "Irish potato",
+   "Gakenke",
+   8.712,
+   8.7701
+  ],
+  [
+   "A",
+   "Irish potato",
+   "Musanze",
+   9.4078,
+   9.2048
+  ],
+  [
+   "A",
+   "Irish potato",
+   "Burera",
+   9.2605,
+   9.2342
+  ],
+  [
+   "A",
+   "Irish potato",
+   "Gicumbi",
+   9.1077,
+   9.0787
+  ],
+  [
+   "A",
+   "Irish potato",
+   "Rwamagana",
+   8.7526,
+   8.5256
+  ],
+  [
+   "A",
+   "Irish potato",
+   "Nyagatare",
+   8.6079,
+   8.3894
+  ],
+  [
+   "A",
+   "Irish potato",
+   "Gatsibo",
+   8.594,
+   8.429
+  ],
+  [
+   "A",
+   "Irish potato",
+   "Kayonza",
+   8.1015,
+   8.5159
+  ],
+  [
+   "A",
+   "Irish potato",
+   "Kirehe",
+   8.482,
+   8.457
+  ],
+  [
+   "A",
+   "Irish potato",
+   "Ngoma",
+   8.3799,
+   8.4454
+  ],
+  [
+   "A",
+   "Irish potato",
+   "Bugesera",
+   8.0128,
+   8.5171
+  ],
+  [
+   "A",
+   "Yams & taro",
+   "Nyanza",
+   8.6552,
+   8.6157
+  ],
+  [
+   "A",
+   "Yams & taro",
+   "Gisagara",
+   8.5399,
+   8.3818
+  ],
+  [
+   "A",
+   "Yams & taro",
+   "Nyaruguru",
+   8.8019,
+   8.6792
+  ],
+  [
+   "A",
+   "Yams & taro",
+   "Nyamagabe",
+   8.9258,
+   8.579
+  ],
+  [
+   "A",
+   "Yams & taro",
+   "Ruhango",
+   8.4111,
+   8.6767
+  ],
+  [
+   "A",
+   "Yams & taro",
+   "Muhanga",
+   9.326,
+   8.5555
+  ],
+  [
+   "A",
+   "Yams & taro",
+   "Kamonyi",
+   8.9001,
+   8.4841
+  ],
+  [
+   "A",
+   "Yams & taro",
+   "Karongi",
+   8.4314,
+   8.6006
+  ],
+  [
+   "A",
+   "Yams & taro",
+   "Rutsiro",
+   8.6114,
+   8.6341
+  ],
+  [
+   "A",
+   "Yams & taro",
+   "Ngororero",
+   8.4388,
+   8.6773
+  ],
+  [
+   "A",
+   "Yams & taro",
+   "Rusizi",
+   8.3584,
+   8.5595
+  ],
+  [
+   "A",
+   "Yams & taro",
+   "Nyamasheke",
+   8.6114,
+   8.6573
+  ],
+  [
+   "A",
+   "Yams & taro",
+   "Gakenke",
+   8.7406,
+   8.6018
+  ],
+  [
+   "A",
+   "Yams & taro",
+   "Kayonza",
+   8.1025,
+   8.445
+  ],
+  [
+   "A",
+   "Yams & taro",
+   "Kirehe",
+   8.2264,
+   8.414
+  ],
+  [
+   "A",
+   "Cooking banana",
+   "Nyarugenge",
+   9.4092,
+   9.5383
+  ],
+  [
+   "A",
+   "Cooking banana",
+   "Gasabo",
+   9.4304,
+   9.5585
+  ],
+  [
+   "A",
+   "Cooking banana",
+   "Nyanza",
+   8.9878,
+   9.3721
+  ],
+  [
+   "A",
+   "Cooking banana",
+   "Gisagara",
+   8.8788,
+   9.2958
+  ],
+  [
+   "A",
+   "Cooking banana",
+   "Nyaruguru",
+   9.6058,
+   9.2334
+  ],
+  [
+   "A",
+   "Cooking banana",
+   "Huye",
+   9.4566,
+   9.1952
+  ],
+  [
+   "A",
+   "Cooking banana",
+   "Nyamagabe",
+   9.0176,
+   9.4215
+  ],
+  [
+   "A",
+   "Cooking banana",
+   "Ruhango",
+   9.1178,
+   9.3095
+  ],
+  [
+   "A",
+   "Cooking banana",
+   "Muhanga",
+   9.4698,
+   9.3832
+  ],
+  [
+   "A",
+   "Cooking banana",
+   "Kamonyi",
+   9.4836,
+   9.2482
+  ],
+  [
+   "A",
+   "Cooking banana",
+   "Karongi",
+   9.5453,
+   9.3402
+  ],
+  [
+   "A",
+   "Cooking banana",
+   "Rutsiro",
+   9.5165,
+   9.2585
+  ],
+  [
+   "A",
+   "Cooking banana",
+   "Rubavu",
+   9.3991,
+   9.3503
+  ],
+  [
+   "A",
+   "Cooking banana",
+   "Ngororero",
+   8.983,
+   9.356
+  ],
+  [
+   "A",
+   "Cooking banana",
+   "Rusizi",
+   9.3082,
+   9.1583
+  ],
+  [
+   "A",
+   "Cooking banana",
+   "Nyamasheke",
+   9.3098,
+   9.4068
+  ],
+  [
+   "A",
+   "Cooking banana",
+   "Rulindo",
+   9.3731,
+   9.3742
+  ],
+  [
+   "A",
+   "Cooking banana",
+   "Gakenke",
+   9.4882,
+   9.3545
+  ],
+  [
+   "A",
+   "Cooking banana",
+   "Musanze",
+   9.4941,
+   9.3419
+  ],
+  [
+   "A",
+   "Cooking banana",
+   "Burera",
+   9.3944,
+   9.4629
+  ],
+  [
+   "A",
+   "Cooking banana",
+   "Gicumbi",
+   9.5601,
+   9.192
+  ],
+  [
+   "A",
+   "Cooking banana",
+   "Rwamagana",
+   9.7371,
+   9.593
+  ],
+  [
+   "A",
+   "Cooking banana",
+   "Nyagatare",
+   9.7394,
+   9.6538
+  ],
+  [
+   "A",
+   "Cooking banana",
+   "Gatsibo",
+   9.6607,
+   9.6729
+  ],
+  [
+   "A",
+   "Cooking banana",
+   "Kayonza",
+   9.6736,
+   9.6703
+  ],
+  [
+   "A",
+   "Cooking banana",
+   "Kirehe",
+   9.6684,
+   9.671
+  ],
+  [
+   "A",
+   "Cooking banana",
+   "Ngoma",
+   9.6126,
+   9.693
+  ],
+  [
+   "A",
+   "Cooking banana",
+   "Bugesera",
+   9.6799,
+   9.5659
+  ],
+  [
+   "A",
+   "Dessert banana",
+   "Gasabo",
+   8.8938,
+   8.9773
+  ],
+  [
+   "A",
+   "Dessert banana",
+   "Nyanza",
+   8.8969,
+   8.8911
+  ],
+  [
+   "A",
+   "Dessert banana",
+   "Gisagara",
+   8.9429,
+   8.9232
+  ],
+  [
+   "A",
+   "Dessert banana",
+   "Nyaruguru",
+   9.1417,
+   8.8829
+  ],
+  [
+   "A",
+   "Dessert banana",
+   "Huye",
+   9.106,
+   8.8755
+  ],
+  [
+   "A",
+   "Dessert banana",
+   "Nyamagabe",
+   8.8667,
+   9.0716
+  ],
+  [
+   "A",
+   "Dessert banana",
+   "Ruhango",
+   8.7964,
+   8.9307
+  ],
+  [
+   "A",
+   "Dessert banana",
+   "Muhanga",
+   9.0132,
+   9.0148
+  ],
+  [
+   "A",
+   "Dessert banana",
+   "Kamonyi",
+   8.7683,
+   8.9232
+  ],
+  [
+   "A",
+   "Dessert banana",
+   "Karongi",
+   9.253,
+   8.9678
+  ],
+  [
+   "A",
+   "Dessert banana",
+   "Rutsiro",
+   8.977,
+   8.9873
+  ],
+  [
+   "A",
+   "Dessert banana",
+   "Ngororero",
+   8.8805,
+   9.0334
+  ],
+  [
+   "A",
+   "Dessert banana",
+   "Nyamasheke",
+   8.9515,
+   9.0601
+  ],
+  [
+   "A",
+   "Dessert banana",
+   "Rulindo",
+   9.065,
+   8.8839
+  ],
+  [
+   "A",
+   "Dessert banana",
+   "Gakenke",
+   8.9489,
+   9.0439
+  ],
+  [
+   "A",
+   "Dessert banana",
+   "Musanze",
+   8.9615,
+   8.9181
+  ],
+  [
+   "A",
+   "Dessert banana",
+   "Gicumbi",
+   8.7193,
+   8.9885
+  ],
+  [
+   "A",
+   "Dessert banana",
+   "Rwamagana",
+   8.9815,
+   9.0017
+  ],
+  [
+   "A",
+   "Dessert banana",
+   "Nyagatare",
+   9.088,
+   9.0898
+  ],
+  [
+   "A",
+   "Dessert banana",
+   "Gatsibo",
+   9.0148,
+   9.0815
+  ],
+  [
+   "A",
+   "Dessert banana",
+   "Kayonza",
+   9.2464,
+   9.0502
+  ],
+  [
+   "A",
+   "Dessert banana",
+   "Kirehe",
+   9.0413,
+   9.0749
+  ],
+  [
+   "A",
+   "Dessert banana",
+   "Ngoma",
+   9.0568,
+   9.0898
+  ],
+  [
+   "A",
+   "Dessert banana",
+   "Bugesera",
+   9.0057,
+   8.9251
+  ],
+  [
+   "A",
+   "Banana for beer",
+   "Nyarugenge",
+   9.3267,
+   9.2588
+  ],
+  [
+   "A",
+   "Banana for beer",
+   "Gasabo",
+   9.2574,
+   9.2888
+  ],
+  [
+   "A",
+   "Banana for beer",
+   "Kicukiro",
+   9.3189,
+   9.2639
+  ],
+  [
+   "A",
+   "Banana for beer",
+   "Nyanza",
+   9.1763,
+   9.268
+  ],
+  [
+   "A",
+   "Banana for beer",
+   "Gisagara",
+   9.2479,
+   9.3008
+  ],
+  [
+   "A",
+   "Banana for beer",
+   "Nyaruguru",
+   9.268,
+   9.1884
+  ],
+  [
+   "A",
+   "Banana for beer",
+   "Huye",
+   9.2565,
+   9.2345
+  ],
+  [
+   "A",
+   "Banana for beer",
+   "Nyamagabe",
+   9.2637,
+   9.2436
+  ],
+  [
+   "A",
+   "Banana for beer",
+   "Ruhango",
+   9.302,
+   9.1922
+  ],
+  [
+   "A",
+   "Banana for beer",
+   "Muhanga",
+   9.2793,
+   9.2526
+  ],
+  [
+   "A",
+   "Banana for beer",
+   "Kamonyi",
+   9.2563,
+   9.2481
+  ],
+  [
+   "A",
+   "Banana for beer",
+   "Karongi",
+   9.3123,
+   9.2197
+  ],
+  [
+   "A",
+   "Banana for beer",
+   "Rutsiro",
+   9.3489,
+   9.2313
+  ],
+  [
+   "A",
+   "Banana for beer",
+   "Rubavu",
+   9.3048,
+   9.201
+  ],
+  [
+   "A",
+   "Banana for beer",
+   "Nyabihu",
+   9.1136,
+   9.2135
+  ],
+  [
+   "A",
+   "Banana for beer",
+   "Ngororero",
+   9.0325,
+   9.2683
+  ],
+  [
+   "A",
+   "Banana for beer",
+   "Rusizi",
+   9.3704,
+   9.2258
+  ],
+  [
+   "A",
+   "Banana for beer",
+   "Nyamasheke",
+   9.0799,
+   9.2684
+  ],
+  [
+   "A",
+   "Banana for beer",
+   "Rulindo",
+   9.1805,
+   9.2405
+  ],
+  [
+   "A",
+   "Banana for beer",
+   "Gakenke",
+   9.3168,
+   9.2185
+  ],
+  [
+   "A",
+   "Banana for beer",
+   "Musanze",
+   9.2464,
+   9.1869
+  ],
+  [
+   "A",
+   "Banana for beer",
+   "Burera",
+   9.0591,
+   9.2244
+  ],
+  [
+   "A",
+   "Banana for beer",
+   "Gicumbi",
+   9.2768,
+   9.1542
+  ],
+  [
+   "A",
+   "Banana for beer",
+   "Rwamagana",
+   9.2785,
+   9.3044
+  ],
+  [
+   "A",
+   "Banana for beer",
+   "Nyagatare",
+   9.3543,
+   9.2818
+  ],
+  [
+   "A",
+   "Banana for beer",
+   "Gatsibo",
+   9.302,
+   9.2759
+  ],
+  [
+   "A",
+   "Banana for beer",
+   "Kayonza",
+   9.1633,
+   9.3295
+  ],
+  [
+   "A",
+   "Banana for beer",
+   "Kirehe",
+   9.3224,
+   9.2708
+  ],
+  [
+   "A",
+   "Banana for beer",
+   "Ngoma",
+   9.3394,
+   9.2547
+  ],
+  [
+   "A",
+   "Banana for beer",
+   "Bugesera",
+   9.2446,
+   9.2829
+  ],
+  [
+   "A",
+   "Bush bean",
+   "Nyarugenge",
+   6.3006,
+   6.3859
+  ],
+  [
+   "A",
+   "Bush bean",
+   "Gasabo",
+   6.4471,
+   6.3849
+  ],
+  [
+   "A",
+   "Bush bean",
+   "Kicukiro",
+   6.2823,
+   6.4472
+  ],
+  [
+   "A",
+   "Bush bean",
+   "Nyanza",
+   6.4036,
+   6.2665
+  ],
+  [
+   "A",
+   "Bush bean",
+   "Gisagara",
+   6.4599,
+   6.444
+  ],
+  [
+   "A",
+   "Bush bean",
+   "Nyaruguru",
+   6.5029,
+   6.4103
+  ],
+  [
+   "A",
+   "Bush bean",
+   "Huye",
+   6.4051,
+   6.3474
+  ],
+  [
+   "A",
+   "Bush bean",
+   "Nyamagabe",
+   6.3916,
+   6.4525
+  ],
+  [
+   "A",
+   "Bush bean",
+   "Ruhango",
+   6.1349,
+   6.3156
+  ],
+  [
+   "A",
+   "Bush bean",
+   "Muhanga",
+   6.0523,
+   6.429
+  ],
+  [
+   "A",
+   "Bush bean",
+   "Kamonyi",
+   6.079,
+   6.3477
+  ],
+  [
+   "A",
+   "Bush bean",
+   "Karongi",
+   6.5426,
+   6.3865
+  ],
+  [
+   "A",
+   "Bush bean",
+   "Rutsiro",
+   6.4131,
+   6.4237
+  ],
+  [
+   "A",
+   "Bush bean",
+   "Rubavu",
+   6.2289,
+   6.5048
+  ],
+  [
+   "A",
+   "Bush bean",
+   "Nyabihu",
+   6.4464,
+   6.4927
+  ],
+  [
+   "A",
+   "Bush bean",
+   "Ngororero",
+   6.3986,
+   6.4171
+  ],
+  [
+   "A",
+   "Bush bean",
+   "Rusizi",
+   6.6417,
+   6.3805
+  ],
+  [
+   "A",
+   "Bush bean",
+   "Nyamasheke",
+   6.3747,
+   6.4527
+  ],
+  [
+   "A",
+   "Bush bean",
+   "Rulindo",
+   6.3725,
+   6.3937
+  ],
+  [
+   "A",
+   "Bush bean",
+   "Gakenke",
+   6.3618,
+   6.4317
+  ],
+  [
+   "A",
+   "Bush bean",
+   "Musanze",
+   6.8089,
+   6.4202
+  ],
+  [
+   "A",
+   "Bush bean",
+   "Burera",
+   6.5744,
+   6.4671
+  ],
+  [
+   "A",
+   "Bush bean",
+   "Gicumbi",
+   6.4787,
+   6.4462
+  ],
+  [
+   "A",
+   "Bush bean",
+   "Rwamagana",
+   6.4416,
+   6.4536
+  ],
+  [
+   "A",
+   "Bush bean",
+   "Nyagatare",
+   6.619,
+   6.531
+  ],
+  [
+   "A",
+   "Bush bean",
+   "Gatsibo",
+   6.5573,
+   6.5021
+  ],
+  [
+   "A",
+   "Bush bean",
+   "Kayonza",
+   6.5222,
+   6.5552
+  ],
+  [
+   "A",
+   "Bush bean",
+   "Kirehe",
+   6.5169,
+   6.5122
+  ],
+  [
+   "A",
+   "Bush bean",
+   "Ngoma",
+   6.5277,
+   6.4936
+  ],
+  [
+   "A",
+   "Bush bean",
+   "Bugesera",
+   6.1489,
+   6.3739
+  ],
+  [
+   "A",
+   "Climbing bean",
+   "Nyanza",
+   6.3909,
+   6.4287
+  ],
+  [
+   "A",
+   "Climbing bean",
+   "Gisagara",
+   6.3439,
+   6.4762
+  ],
+  [
+   "A",
+   "Climbing bean",
+   "Nyaruguru",
+   6.5283,
+   6.675
+  ],
+  [
+   "A",
+   "Climbing bean",
+   "Huye",
+   6.4414,
+   6.3227
+  ],
+  [
+   "A",
+   "Climbing bean",
+   "Nyamagabe",
+   6.5028,
+   6.6866
+  ],
+  [
+   "A",
+   "Climbing bean",
+   "Ruhango",
+   6.2791,
+   6.4567
+  ],
+  [
+   "A",
+   "Climbing bean",
+   "Muhanga",
+   6.4421,
+   6.7926
+  ],
+  [
+   "A",
+   "Climbing bean",
+   "Kamonyi",
+   6.277,
+   6.515
+  ],
+  [
+   "A",
+   "Climbing bean",
+   "Karongi",
+   6.9486,
+   6.735
+  ],
+  [
+   "A",
+   "Climbing bean",
+   "Rutsiro",
+   6.7308,
+   6.7356
+  ],
+  [
+   "A",
+   "Climbing bean",
+   "Rubavu",
+   6.5944,
+   6.7967
+  ],
+  [
+   "A",
+   "Climbing bean",
+   "Nyabihu",
+   6.9475,
+   6.7799
+  ],
+  [
+   "A",
+   "Climbing bean",
+   "Ngororero",
+   6.7841,
+   6.7191
+  ],
+  [
+   "A",
+   "Climbing bean",
+   "Rusizi",
+   6.7932,
+   6.4734
+  ],
+  [
+   "A",
+   "Climbing bean",
+   "Nyamasheke",
+   6.7173,
+   6.6437
+  ],
+  [
+   "A",
+   "Climbing bean",
+   "Rulindo",
+   6.7183,
+   6.7731
+  ],
+  [
+   "A",
+   "Climbing bean",
+   "Gakenke",
+   6.7069,
+   6.7954
+  ],
+  [
+   "A",
+   "Climbing bean",
+   "Musanze",
+   7.0184,
+   6.7658
+  ],
+  [
+   "A",
+   "Climbing bean",
+   "Burera",
+   6.8737,
+   6.7947
+  ],
+  [
+   "A",
+   "Climbing bean",
+   "Gicumbi",
+   6.6949,
+   6.7606
+  ],
+  [
+   "A",
+   "Climbing bean",
+   "Rwamagana",
+   6.4141,
+   6.6648
+  ],
+  [
+   "A",
+   "Climbing bean",
+   "Nyagatare",
+   6.9229,
+   6.6648
+  ],
+  [
+   "A",
+   "Climbing bean",
+   "Gatsibo",
+   6.7583,
+   6.5788
+  ],
+  [
+   "A",
+   "Climbing bean",
+   "Kayonza",
+   6.7425,
+   6.7099
+  ],
+  [
+   "A",
+   "Climbing bean",
+   "Kirehe",
+   6.474,
+   6.6498
+  ],
+  [
+   "A",
+   "Climbing bean",
+   "Ngoma",
+   6.6844,
+   6.5436
+  ],
+  [
+   "A",
+   "Pea",
+   "Nyanza",
+   6.706,
+   6.2325
+  ],
+  [
+   "A",
+   "Pea",
+   "Nyaruguru",
+   6.2582,
+   6.3112
+  ],
+  [
+   "A",
+   "Pea",
+   "Nyamagabe",
+   6.1079,
+   6.27
+  ],
+  [
+   "A",
+   "Pea",
+   "Rutsiro",
+   6.3154,
+   6.2211
+  ],
+  [
+   "A",
+   "Pea",
+   "Rubavu",
+   6.1023,
+   6.2706
+  ],
+  [
+   "A",
+   "Pea",
+   "Nyabihu",
+   6.3901,
+   6.3395
+  ],
+  [
+   "A",
+   "Pea",
+   "Ngororero",
+   6.3423,
+   6.2144
+  ],
+  [
+   "A",
+   "Pea",
+   "Rulindo",
+   6.2691,
+   6.2912
+  ],
+  [
+   "A",
+   "Pea",
+   "Gakenke",
+   6.1652,
+   6.2587
+  ],
+  [
+   "A",
+   "Pea",
+   "Burera",
+   6.4852,
+   6.2904
+  ],
+  [
+   "A",
+   "Pea",
+   "Gicumbi",
+   6.5255,
+   6.3131
+  ],
+  [
+   "A",
+   "Pea",
+   "Nyagatare",
+   6.7986,
+   6.4495
+  ],
+  [
+   "A",
+   "Pea",
+   "Gatsibo",
+   6.5278,
+   6.5172
+  ],
+  [
+   "A",
+   "Pea",
+   "Kirehe",
+   6.2949,
+   6.5754
+  ],
+  [
+   "A",
+   "Groundnut",
+   "Nyanza",
+   5.8735,
+   5.9047
+  ],
+  [
+   "A",
+   "Groundnut",
+   "Gisagara",
+   6.0608,
+   5.9152
+  ],
+  [
+   "A",
+   "Groundnut",
+   "Ruhango",
+   5.4996,
+   6.0102
+  ],
+  [
+   "A",
+   "Groundnut",
+   "Kamonyi",
+   6.1135,
+   5.8527
+  ],
+  [
+   "A",
+   "Groundnut",
+   "Rusizi",
+   6.2748,
+   5.985
+  ],
+  [
+   "A",
+   "Groundnut",
+   "Nyamasheke",
+   5.993,
+   6.04
+  ],
+  [
+   "A",
+   "Groundnut",
+   "Gakenke",
+   6.512,
+   5.9737
+  ],
+  [
+   "A",
+   "Groundnut",
+   "Gicumbi",
+   5.9149,
+   6.1567
+  ],
+  [
+   "A",
+   "Groundnut",
+   "Rwamagana",
+   6.0927,
+   6.0519
+  ],
+  [
+   "A",
+   "Groundnut",
+   "Nyagatare",
+   6.1115,
+   6.0519
+  ],
+  [
+   "A",
+   "Groundnut",
+   "Gatsibo",
+   6.2484,
+   6.0129
+  ],
+  [
+   "A",
+   "Groundnut",
+   "Kayonza",
+   5.8102,
+   6.1272
+  ],
+  [
+   "A",
+   "Groundnut",
+   "Kirehe",
+   6.136,
+   6.041
+  ],
+  [
+   "A",
+   "Groundnut",
+   "Ngoma",
+   6.0127,
+   6.013
+  ],
+  [
+   "A",
+   "Groundnut",
+   "Bugesera",
+   6.0445,
+   6.0073
+  ],
+  [
+   "A",
+   "Soybean",
+   "Gasabo",
+   6.2725,
+   6.2167
+  ],
+  [
+   "A",
+   "Soybean",
+   "Nyanza",
+   5.904,
+   6.2576
+  ],
+  [
+   "A",
+   "Soybean",
+   "Gisagara",
+   6.2866,
+   6.1975
+  ],
+  [
+   "A",
+   "Soybean",
+   "Nyaruguru",
+   6.1392,
+   6.2361
+  ],
+  [
+   "A",
+   "Soybean",
+   "Huye",
+   6.3092,
+   6.1959
+  ],
+  [
+   "A",
+   "Soybean",
+   "Nyamagabe",
+   6.2473,
+   6.3009
+  ],
+  [
+   "A",
+   "Soybean",
+   "Ruhango",
+   6.1282,
+   6.2227
+  ],
+  [
+   "A",
+   "Soybean",
+   "Muhanga",
+   6.0865,
+   6.335
+  ],
+  [
+   "A",
+   "Soybean",
+   "Kamonyi",
+   6.3206,
+   6.1535
+  ],
+  [
+   "A",
+   "Soybean",
+   "Karongi",
+   6.4374,
+   6.3108
+  ],
+  [
+   "A",
+   "Soybean",
+   "Rutsiro",
+   6.3208,
+   6.3167
+  ],
+  [
+   "A",
+   "Soybean",
+   "Rubavu",
+   5.9157,
+   6.2419
+  ],
+  [
+   "A",
+   "Soybean",
+   "Ngororero",
+   6.2977,
+   6.3274
+  ],
+  [
+   "A",
+   "Soybean",
+   "Rusizi",
+   6.3043,
+   6.2142
+  ],
+  [
+   "A",
+   "Soybean",
+   "Nyamasheke",
+   6.3571,
+   6.1912
+  ],
+  [
+   "A",
+   "Soybean",
+   "Rulindo",
+   6.3405,
+   6.2469
+  ],
+  [
+   "A",
+   "Soybean",
+   "Gakenke",
+   6.2843,
+   6.3491
+  ],
+  [
+   "A",
+   "Soybean",
+   "Gicumbi",
+   6.0591,
+   6.2562
+  ],
+  [
+   "A",
+   "Soybean",
+   "Rwamagana",
+   6.2828,
+   6.436
+  ],
+  [
+   "A",
+   "Soybean",
+   "Nyagatare",
+   6.4733,
+   6.328
+  ],
+  [
+   "A",
+   "Soybean",
+   "Gatsibo",
+   5.9952,
+   6.3999
+  ],
+  [
+   "A",
+   "Soybean",
+   "Kayonza",
+   5.8404,
+   6.4862
+  ],
+  [
+   "A",
+   "Soybean",
+   "Kirehe",
+   7.3323,
+   6.0656
+  ],
+  [
+   "A",
+   "Soybean",
+   "Ngoma",
+   6.1442,
+   6.4852
+  ],
+  [
+   "A",
+   "Soybean",
+   "Bugesera",
+   5.8571,
+   6.255
+  ],
+  [
+   "B",
+   "Maize",
+   "Nyarugenge",
+   6.8447,
+   6.9895
+  ],
+  [
+   "B",
+   "Maize",
+   "Gasabo",
+   7.139,
+   6.8395
+  ],
+  [
+   "B",
+   "Maize",
+   "Kicukiro",
+   6.6197,
+   7.0318
+  ],
+  [
+   "B",
+   "Maize",
+   "Nyanza",
+   7.1378,
+   6.8609
+  ],
+  [
+   "B",
+   "Maize",
+   "Gisagara",
+   6.8848,
+   6.9904
+  ],
+  [
+   "B",
+   "Maize",
+   "Nyaruguru",
+   7.0344,
+   6.9819
+  ],
+  [
+   "B",
+   "Maize",
+   "Huye",
+   6.9856,
+   7.0296
+  ],
+  [
+   "B",
+   "Maize",
+   "Nyamagabe",
+   7.0583,
+   7.0023
+  ],
+  [
+   "B",
+   "Maize",
+   "Ruhango",
+   6.7766,
+   7.0347
+  ],
+  [
+   "B",
+   "Maize",
+   "Muhanga",
+   6.9409,
+   6.9936
+  ],
+  [
+   "B",
+   "Maize",
+   "Kamonyi",
+   7.0615,
+   6.9348
+  ],
+  [
+   "B",
+   "Maize",
+   "Karongi",
+   6.9802,
+   6.9813
+  ],
+  [
+   "B",
+   "Maize",
+   "Rutsiro",
+   7.02,
+   7.007
+  ],
+  [
+   "B",
+   "Maize",
+   "Rubavu",
+   7.2537,
+   7.1765
+  ],
+  [
+   "B",
+   "Maize",
+   "Nyabihu",
+   7.1969,
+   7.164
+  ],
+  [
+   "B",
+   "Maize",
+   "Ngororero",
+   7.0572,
+   6.9637
+  ],
+  [
+   "B",
+   "Maize",
+   "Rusizi",
+   6.8905,
+   6.9383
+  ],
+  [
+   "B",
+   "Maize",
+   "Nyamasheke",
+   6.9539,
+   6.9204
+  ],
+  [
+   "B",
+   "Maize",
+   "Rulindo",
+   6.919,
+   7.0006
+  ],
+  [
+   "B",
+   "Maize",
+   "Gakenke",
+   6.8753,
+   6.965
+  ],
+  [
+   "B",
+   "Maize",
+   "Musanze",
+   7.315,
+   7.1027
+  ],
+  [
+   "B",
+   "Maize",
+   "Burera",
+   7.174,
+   7.1309
+  ],
+  [
+   "B",
+   "Maize",
+   "Gicumbi",
+   6.97,
+   7.1367
+  ],
+  [
+   "B",
+   "Maize",
+   "Rwamagana",
+   6.7122,
+   7.1382
+  ],
+  [
+   "B",
+   "Maize",
+   "Nyagatare",
+   7.333,
+   6.9337
+  ],
+  [
+   "B",
+   "Maize",
+   "Gatsibo",
+   7.1019,
+   7.0408
+  ],
+  [
+   "B",
+   "Maize",
+   "Kayonza",
+   7.0056,
+   7.0648
+  ],
+  [
+   "B",
+   "Maize",
+   "Kirehe",
+   7.7534,
+   6.8779
+  ],
+  [
+   "B",
+   "Maize",
+   "Ngoma",
+   6.6918,
+   7.1571
+  ],
+  [
+   "B",
+   "Maize",
+   "Bugesera",
+   6.9151,
+   6.911
+  ],
+  [
+   "B",
+   "Sorghum",
+   "Nyarugenge",
+   6.7459,
+   6.9412
+  ],
+  [
+   "B",
+   "Sorghum",
+   "Gasabo",
+   6.9003,
+   6.9898
+  ],
+  [
+   "B",
+   "Sorghum",
+   "Kicukiro",
+   7.0222,
+   6.9421
+  ],
+  [
+   "B",
+   "Sorghum",
+   "Nyanza",
+   6.8715,
+   6.9759
+  ],
+  [
+   "B",
+   "Sorghum",
+   "Gisagara",
+   6.9276,
+   6.9383
+  ],
+  [
+   "B",
+   "Sorghum",
+   "Nyaruguru",
+   6.6939,
+   7.012
+  ],
+  [
+   "B",
+   "Sorghum",
+   "Huye",
+   6.9377,
+   6.866
+  ],
+  [
+   "B",
+   "Sorghum",
+   "Nyamagabe",
+   6.833,
+   6.9313
+  ],
+  [
+   "B",
+   "Sorghum",
+   "Ruhango",
+   6.9729,
+   6.9269
+  ],
+  [
+   "B",
+   "Sorghum",
+   "Kamonyi",
+   6.9709,
+   6.8951
+  ],
+  [
+   "B",
+   "Sorghum",
+   "Karongi",
+   6.9903,
+   6.9482
+  ],
+  [
+   "B",
+   "Sorghum",
+   "Rulindo",
+   6.9677,
+   7.0512
+  ],
+  [
+   "B",
+   "Sorghum",
+   "Gakenke",
+   7.1601,
+   6.9187
+  ],
+  [
+   "B",
+   "Sorghum",
+   "Musanze",
+   7.1629,
+   7.082
+  ],
+  [
+   "B",
+   "Sorghum",
+   "Burera",
+   7.1926,
+   7.0896
+  ],
+  [
+   "B",
+   "Sorghum",
+   "Gicumbi",
+   7.2569,
+   7.0559
+  ],
+  [
+   "B",
+   "Sorghum",
+   "Rwamagana",
+   6.9778,
+   7.123
+  ],
+  [
+   "B",
+   "Sorghum",
+   "Nyagatare",
+   7.1824,
+   7.0926
+  ],
+  [
+   "B",
+   "Sorghum",
+   "Gatsibo",
+   7.2353,
+   7.0587
+  ],
+  [
+   "B",
+   "Sorghum",
+   "Kayonza",
+   7.2506,
+   7.0548
+  ],
+  [
+   "B",
+   "Sorghum",
+   "Kirehe",
+   6.9565,
+   7.1284
+  ],
+  [
+   "B",
+   "Sorghum",
+   "Ngoma",
+   7.0498,
+   7.0616
+  ],
+  [
+   "B",
+   "Sorghum",
+   "Bugesera",
+   6.9067,
+   7.0336
+  ],
+  [
+   "B",
+   "Paddy rice",
+   "Gasabo",
+   8.2404,
+   8.1854
+  ],
+  [
+   "B",
+   "Paddy rice",
+   "Nyanza",
+   8.2759,
+   8.2785
+  ],
+  [
+   "B",
+   "Paddy rice",
+   "Gisagara",
+   8.1593,
+   8.2874
+  ],
+  [
+   "B",
+   "Paddy rice",
+   "Huye",
+   8.3873,
+   8.2304
+  ],
+  [
+   "B",
+   "Paddy rice",
+   "Ruhango",
+   8.4107,
+   8.2825
+  ],
+  [
+   "B",
+   "Paddy rice",
+   "Kamonyi",
+   8.0755,
+   8.3286
+  ],
+  [
+   "B",
+   "Paddy rice",
+   "Rusizi",
+   8.4886,
+   8.3093
+  ],
+  [
+   "B",
+   "Paddy rice",
+   "Nyamasheke",
+   8.3913,
+   8.3127
+  ],
+  [
+   "B",
+   "Paddy rice",
+   "Rwamagana",
+   8.3064,
+   8.2501
+  ],
+  [
+   "B",
+   "Paddy rice",
+   "Nyagatare",
+   8.3635,
+   8.2788
+  ],
+  [
+   "B",
+   "Paddy rice",
+   "Gatsibo",
+   8.2659,
+   8.2602
+  ],
+  [
+   "B",
+   "Paddy rice",
+   "Kayonza",
+   8.0033,
+   8.3259
+  ],
+  [
+   "B",
+   "Paddy rice",
+   "Kirehe",
+   8.5457,
+   8.1903
+  ],
+  [
+   "B",
+   "Paddy rice",
+   "Ngoma",
+   8.1855,
+   8.2852
+  ],
+  [
+   "B",
+   "Paddy rice",
+   "Bugesera",
+   8.5395,
+   8.2584
+  ],
+  [
+   "B",
+   "Wheat",
+   "Nyaruguru",
+   6.4103,
+   7.2461
+  ],
+  [
+   "B",
+   "Wheat",
+   "Nyamagabe",
+   7.25,
+   7.0347
+  ],
+  [
+   "B",
+   "Wheat",
+   "Ngororero",
+   7.0287,
+   6.9774
+  ],
+  [
+   "B",
+   "Wheat",
+   "Gakenke",
+   6.9931,
+   6.9621
+  ],
+  [
+   "B",
+   "Wheat",
+   "Gicumbi",
+   7.1531,
+   7.0604
+  ],
+  [
+   "B",
+   "Wheat",
+   "Gatsibo",
+   6.3426,
+   7.1819
+  ],
+  [
+   "B",
+   "Cassava",
+   "Nyarugenge",
+   9.3225,
+   9.5701
+  ],
+  [
+   "B",
+   "Cassava",
+   "Gasabo",
+   9.3483,
+   9.6334
+  ],
+  [
+   "B",
+   "Cassava",
+   "Nyanza",
+   9.6276,
+   9.6106
+  ],
+  [
+   "B",
+   "Cassava",
+   "Gisagara",
+   9.6063,
+   9.6804
+  ],
+  [
+   "B",
+   "Cassava",
+   "Nyaruguru",
+   9.4897,
+   9.5949
+  ],
+  [
+   "B",
+   "Cassava",
+   "Huye",
+   9.7368,
+   9.5748
+  ],
+  [
+   "B",
+   "Cassava",
+   "Nyamagabe",
+   9.483,
+   9.5065
+  ],
+  [
+   "B",
+   "Cassava",
+   "Ruhango",
+   9.7815,
+   9.6031
+  ],
+  [
+   "B",
+   "Cassava",
+   "Muhanga",
+   9.7154,
+   9.5165
+  ],
+  [
+   "B",
+   "Cassava",
+   "Kamonyi",
+   9.5759,
+   9.581
+  ],
+  [
+   "B",
+   "Cassava",
+   "Karongi",
+   9.5926,
+   9.5486
+  ],
+  [
+   "B",
+   "Cassava",
+   "Rutsiro",
+   9.6122,
+   9.6006
+  ],
+  [
+   "B",
+   "Cassava",
+   "Rubavu",
+   9.4528,
+   9.6015
+  ],
+  [
+   "B",
+   "Cassava",
+   "Ngororero",
+   9.2411,
+   9.6119
+  ],
+  [
+   "B",
+   "Cassava",
+   "Rusizi",
+   9.3297,
+   9.6219
+  ],
+  [
+   "B",
+   "Cassava",
+   "Nyamasheke",
+   9.4723,
+   9.5483
+  ],
+  [
+   "B",
+   "Cassava",
+   "Rulindo",
+   9.7007,
+   9.5086
+  ],
+  [
+   "B",
+   "Cassava",
+   "Gakenke",
+   9.6566,
+   9.6552
+  ],
+  [
+   "B",
+   "Cassava",
+   "Gicumbi",
+   9.6033,
+   9.5054
+  ],
+  [
+   "B",
+   "Cassava",
+   "Rwamagana",
+   9.7288,
+   9.6622
+  ],
+  [
+   "B",
+   "Cassava",
+   "Nyagatare",
+   9.7739,
+   9.6881
+  ],
+  [
+   "B",
+   "Cassava",
+   "Gatsibo",
+   9.7317,
+   9.6615
+  ],
+  [
+   "B",
+   "Cassava",
+   "Kayonza",
+   9.6832,
+   9.6736
+  ],
+  [
+   "B",
+   "Cassava",
+   "Kirehe",
+   9.6024,
+   9.6938
+  ],
+  [
+   "B",
+   "Cassava",
+   "Ngoma",
+   9.6314,
+   9.6715
+  ],
+  [
+   "B",
+   "Cassava",
+   "Bugesera",
+   9.6088,
+   9.6799
+  ],
+  [
+   "B",
+   "Sweet potato",
+   "Gasabo",
+   8.8043,
+   8.9542
+  ],
+  [
+   "B",
+   "Sweet potato",
+   "Nyanza",
+   8.991,
+   8.8678
+  ],
+  [
+   "B",
+   "Sweet potato",
+   "Gisagara",
+   8.9546,
+   8.9144
+  ],
+  [
+   "B",
+   "Sweet potato",
+   "Nyaruguru",
+   9.13,
+   9.0382
+  ],
+  [
+   "B",
+   "Sweet potato",
+   "Huye",
+   9.0289,
+   8.9826
+  ],
+  [
+   "B",
+   "Sweet potato",
+   "Nyamagabe",
+   9.0116,
+   9.0209
+  ],
+  [
+   "B",
+   "Sweet potato",
+   "Ruhango",
+   8.783,
+   8.9787
+  ],
+  [
+   "B",
+   "Sweet potato",
+   "Muhanga",
+   9.013,
+   8.9973
+  ],
+  [
+   "B",
+   "Sweet potato",
+   "Kamonyi",
+   8.8548,
+   8.9547
+  ],
+  [
+   "B",
+   "Sweet potato",
+   "Karongi",
+   9.0157,
+   9.0634
+  ],
+  [
+   "B",
+   "Sweet potato",
+   "Rutsiro",
+   8.9483,
+   9.0828
+  ],
+  [
+   "B",
+   "Sweet potato",
+   "Rubavu",
+   8.9833,
+   8.9918
+  ],
+  [
+   "B",
+   "Sweet potato",
+   "Nyabihu",
+   8.9304,
+   8.982
+  ],
+  [
+   "B",
+   "Sweet potato",
+   "Ngororero",
+   8.8898,
+   9.0673
+  ],
+  [
+   "B",
+   "Sweet potato",
+   "Rusizi",
+   9.0655,
+   8.9422
+  ],
+  [
+   "B",
+   "Sweet potato",
+   "Nyamasheke",
+   9.0402,
+   8.9986
+  ],
+  [
+   "B",
+   "Sweet potato",
+   "Rulindo",
+   9.1032,
+   9.0015
+  ],
+  [
+   "B",
+   "Sweet potato",
+   "Gakenke",
+   9.2288,
+   9.0201
+  ],
+  [
+   "B",
+   "Sweet potato",
+   "Musanze",
+   9.0851,
+   9.0085
+  ],
+  [
+   "B",
+   "Sweet potato",
+   "Burera",
+   9.0034,
+   9.0249
+  ],
+  [
+   "B",
+   "Sweet potato",
+   "Gicumbi",
+   9.0225,
+   8.999
+  ],
+  [
+   "B",
+   "Sweet potato",
+   "Rwamagana",
+   8.8627,
+   8.9011
+  ],
+  [
+   "B",
+   "Sweet potato",
+   "Nyagatare",
+   8.6409,
+   8.8576
+  ],
+  [
+   "B",
+   "Sweet potato",
+   "Gatsibo",
+   9.1252,
+   8.8355
+  ],
+  [
+   "B",
+   "Sweet potato",
+   "Kayonza",
+   8.8251,
+   8.9105
+  ],
+  [
+   "B",
+   "Sweet potato",
+   "Kirehe",
+   8.8065,
+   8.9151
+  ],
+  [
+   "B",
+   "Sweet potato",
+   "Ngoma",
+   8.8475,
+   8.8314
+  ],
+  [
+   "B",
+   "Sweet potato",
+   "Bugesera",
+   8.6174,
+   8.9566
+  ],
+  [
+   "B",
+   "Irish potato",
+   "Gasabo",
+   8.1915,
+   8.4203
+  ],
+  [
+   "B",
+   "Irish potato",
+   "Nyanza",
+   8.2858,
+   8.2612
+  ],
+  [
+   "B",
+   "Irish potato",
+   "Nyaruguru",
+   8.9247,
+   8.745
+  ],
+  [
+   "B",
+   "Irish potato",
+   "Nyamagabe",
+   8.9595,
+   8.6751
+  ],
+  [
+   "B",
+   "Irish potato",
+   "Kamonyi",
+   8.6256,
+   8.3388
+  ],
+  [
+   "B",
+   "Irish potato",
+   "Rutsiro",
+   8.4805,
+   8.6668
+  ],
+  [
+   "B",
+   "Irish potato",
+   "Rubavu",
+   9.0613,
+   8.885
+  ],
+  [
+   "B",
+   "Irish potato",
+   "Nyabihu",
+   9.0568,
+   8.8234
+  ],
+  [
+   "B",
+   "Irish potato",
+   "Ngororero",
+   8.5727,
+   8.7501
+  ],
+  [
+   "B",
+   "Irish potato",
+   "Rulindo",
+   8.3975,
+   8.5862
+  ],
+  [
+   "B",
+   "Irish potato",
+   "Gakenke",
+   8.6357,
+   8.5191
+  ],
+  [
+   "B",
+   "Irish potato",
+   "Musanze",
+   9.1116,
+   8.8277
+  ],
+  [
+   "B",
+   "Irish potato",
+   "Burera",
+   8.8912,
+   8.8718
+  ],
+  [
+   "B",
+   "Irish potato",
+   "Gicumbi",
+   8.7319,
+   8.6479
+  ],
+  [
+   "B",
+   "Irish potato",
+   "Rwamagana",
+   8.2607,
+   8.3938
+  ],
+  [
+   "B",
+   "Irish potato",
+   "Nyagatare",
+   8.4332,
+   8.2536
+  ],
+  [
+   "B",
+   "Irish potato",
+   "Gatsibo",
+   8.4828,
+   8.3383
+  ],
+  [
+   "B",
+   "Irish potato",
+   "Kayonza",
+   8.3348,
+   8.3753
+  ],
+  [
+   "B",
+   "Irish potato",
+   "Kirehe",
+   8.2915,
+   8.3861
+  ],
+  [
+   "B",
+   "Irish potato",
+   "Ngoma",
+   8.4661,
+   8.2957
+  ],
+  [
+   "B",
+   "Irish potato",
+   "Bugesera",
+   7.9363,
+   8.3739
+  ],
+  [
+   "B",
+   "Yams & taro",
+   "Kicukiro",
+   8.6009,
+   8.6066
+  ],
+  [
+   "B",
+   "Yams & taro",
+   "Nyanza",
+   8.7239,
+   8.7491
+  ],
+  [
+   "B",
+   "Yams & taro",
+   "Gisagara",
+   9.1592,
+   8.9632
+  ],
+  [
+   "B",
+   "Yams & taro",
+   "Nyaruguru",
+   9.0257,
+   8.9826
+  ],
+  [
+   "B",
+   "Yams & taro",
+   "Nyamagabe",
+   8.9114,
+   9.0233
+  ],
+  [
+   "B",
+   "Yams & taro",
+   "Ruhango",
+   8.9534,
+   8.9389
+  ],
+  [
+   "B",
+   "Yams & taro",
+   "Muhanga",
+   8.8674,
+   9.0624
+  ],
+  [
+   "B",
+   "Yams & taro",
+   "Kamonyi",
+   9.0278,
+   8.8455
+  ],
+  [
+   "B",
+   "Yams & taro",
+   "Karongi",
+   9.1037,
+   8.986
+  ],
+  [
+   "B",
+   "Yams & taro",
+   "Rutsiro",
+   9.0707,
+   9.0619
+  ],
+  [
+   "B",
+   "Yams & taro",
+   "Ngororero",
+   9.0721,
+   8.9821
+  ],
+  [
+   "B",
+   "Yams & taro",
+   "Rusizi",
+   9.1476,
+   8.9203
+  ],
+  [
+   "B",
+   "Yams & taro",
+   "Nyamasheke",
+   8.8446,
+   9.0576
+  ],
+  [
+   "B",
+   "Yams & taro",
+   "Gakenke",
+   9.046,
+   9.0284
+  ],
+  [
+   "B",
+   "Yams & taro",
+   "Gatsibo",
+   8.7837,
+   8.4835
+  ],
+  [
+   "B",
+   "Yams & taro",
+   "Kayonza",
+   8.5764,
+   8.6128
+  ],
+  [
+   "B",
+   "Yams & taro",
+   "Kirehe",
+   8.3426,
+   8.6712
+  ],
+  [
+   "B",
+   "Yams & taro",
+   "Bugesera",
+   8.4141,
+   8.7655
+  ],
+  [
+   "B",
+   "Cooking banana",
+   "Gasabo",
+   9.7244,
+   9.7556
+  ],
+  [
+   "B",
+   "Cooking banana",
+   "Nyanza",
+   9.2737,
+   9.5841
+  ],
+  [
+   "B",
+   "Cooking banana",
+   "Gisagara",
+   9.6321,
+   9.4907
+  ],
+  [
+   "B",
+   "Cooking banana",
+   "Nyaruguru",
+   9.4857,
+   9.6208
+  ],
+  [
+   "B",
+   "Cooking banana",
+   "Huye",
+   9.3624,
+   9.5021
+  ],
+  [
+   "B",
+   "Cooking banana",
+   "Muhanga",
+   9.6159,
+   9.658
+  ],
+  [
+   "B",
+   "Cooking banana",
+   "Kamonyi",
+   9.617,
+   9.5078
+  ],
+  [
+   "B",
+   "Cooking banana",
+   "Karongi",
+   9.6708,
+   9.5828
+  ],
+  [
+   "B",
+   "Cooking banana",
+   "Rutsiro",
+   9.7277,
+   9.7041
+  ],
+  [
+   "B",
+   "Cooking banana",
+   "Rubavu",
+   9.6747,
+   9.6607
+  ],
+  [
+   "B",
+   "Cooking banana",
+   "Ngororero",
+   9.6021,
+   9.6891
+  ],
+  [
+   "B",
+   "Cooking banana",
+   "Rusizi",
+   9.7096,
+   9.4387
+  ],
+  [
+   "B",
+   "Cooking banana",
+   "Nyamasheke",
+   9.4866,
+   9.535
+  ],
+  [
+   "B",
+   "Cooking banana",
+   "Rulindo",
+   9.7288,
+   9.736
+  ],
+  [
+   "B",
+   "Cooking banana",
+   "Gakenke",
+   9.742,
+   9.6858
+  ],
+  [
+   "B",
+   "Cooking banana",
+   "Musanze",
+   9.4292,
+   9.7234
+  ],
+  [
+   "B",
+   "Cooking banana",
+   "Burera",
+   9.7646,
+   9.6563
+  ],
+  [
+   "B",
+   "Cooking banana",
+   "Gicumbi",
+   9.7211,
+   9.6617
+  ],
+  [
+   "B",
+   "Cooking banana",
+   "Rwamagana",
+   9.8457,
+   9.8064
+  ],
+  [
+   "B",
+   "Cooking banana",
+   "Nyagatare",
+   9.8638,
+   9.7661
+  ],
+  [
+   "B",
+   "Cooking banana",
+   "Gatsibo",
+   9.7445,
+   9.8317
+  ],
+  [
+   "B",
+   "Cooking banana",
+   "Kayonza",
+   9.8417,
+   9.8074
+  ],
+  [
+   "B",
+   "Cooking banana",
+   "Kirehe",
+   9.8756,
+   9.7989
+  ],
+  [
+   "B",
+   "Cooking banana",
+   "Ngoma",
+   9.7637,
+   9.8544
+  ],
+  [
+   "B",
+   "Cooking banana",
+   "Bugesera",
+   9.6326,
+   9.6569
+  ],
+  [
+   "B",
+   "Dessert banana",
+   "Gasabo",
+   9.4443,
+   9.3348
+  ],
+  [
+   "B",
+   "Dessert banana",
+   "Nyanza",
+   9.1369,
+   9.3443
+  ],
+  [
+   "B",
+   "Dessert banana",
+   "Gisagara",
+   9.153,
+   9.2675
+  ],
+  [
+   "B",
+   "Dessert banana",
+   "Nyaruguru",
+   9.0925,
+   9.3192
+  ],
+  [
+   "B",
+   "Dessert banana",
+   "Huye",
+   9.2793,
+   9.1597
+  ],
+  [
+   "B",
+   "Dessert banana",
+   "Ruhango",
+   9.3972,
+   9.2461
+  ],
+  [
+   "B",
+   "Dessert banana",
+   "Muhanga",
+   9.2543,
+   9.4065
+  ],
+  [
+   "B",
+   "Dessert banana",
+   "Kamonyi",
+   9.2565,
+   9.301
+  ],
+  [
+   "B",
+   "Dessert banana",
+   "Karongi",
+   9.3904,
+   9.319
+  ],
+  [
+   "B",
+   "Dessert banana",
+   "Rutsiro",
+   9.5579,
+   9.4443
+  ],
+  [
+   "B",
+   "Dessert banana",
+   "Ngororero",
+   9.364,
+   9.4545
+  ],
+  [
+   "B",
+   "Dessert banana",
+   "Nyamasheke",
+   9.3117,
+   9.2543
+  ],
+  [
+   "B",
+   "Dessert banana",
+   "Rulindo",
+   9.4077,
+   9.4147
+  ],
+  [
+   "B",
+   "Dessert banana",
+   "Gakenke",
+   9.6152,
+   9.4026
+  ],
+  [
+   "B",
+   "Dessert banana",
+   "Musanze",
+   8.9513,
+   9.4289
+  ],
+  [
+   "B",
+   "Dessert banana",
+   "Gicumbi",
+   9.1995,
+   9.2239
+  ],
+  [
+   "B",
+   "Dessert banana",
+   "Rwamagana",
+   9.2592,
+   9.26
+  ],
+  [
+   "B",
+   "Dessert banana",
+   "Nyagatare",
+   9.0731,
+   9.3618
+  ],
+  [
+   "B",
+   "Dessert banana",
+   "Gatsibo",
+   9.3691,
+   9.2326
+  ],
+  [
+   "B",
+   "Dessert banana",
+   "Kayonza",
+   9.3818,
+   9.2294
+  ],
+  [
+   "B",
+   "Dessert banana",
+   "Kirehe",
+   9.2372,
+   9.2655
+  ],
+  [
+   "B",
+   "Dessert banana",
+   "Ngoma",
+   9.052,
+   9.2927
+  ],
+  [
+   "B",
+   "Dessert banana",
+   "Bugesera",
+   9.4373,
+   9.2043
+  ],
+  [
+   "B",
+   "Banana for beer",
+   "Nyarugenge",
+   9.256,
+   9.1542
+  ],
+  [
+   "B",
+   "Banana for beer",
+   "Gasabo",
+   9.1221,
+   9.2094
+  ],
+  [
+   "B",
+   "Banana for beer",
+   "Kicukiro",
+   9.2228,
+   9.1396
+  ],
+  [
+   "B",
+   "Banana for beer",
+   "Nyanza",
+   9.0867,
+   9.1149
+  ],
+  [
+   "B",
+   "Banana for beer",
+   "Gisagara",
+   9.2193,
+   9.0809
+  ],
+  [
+   "B",
+   "Banana for beer",
+   "Nyaruguru",
+   8.9533,
+   9.1237
+  ],
+  [
+   "B",
+   "Banana for beer",
+   "Huye",
+   9.0114,
+   9.1111
+  ],
+  [
+   "B",
+   "Banana for beer",
+   "Nyamagabe",
+   8.6969,
+   9.1582
+  ],
+  [
+   "B",
+   "Banana for beer",
+   "Ruhango",
+   9.0402,
+   9.1272
+  ],
+  [
+   "B",
+   "Banana for beer",
+   "Muhanga",
+   9.1761,
+   9.2344
+  ],
+  [
+   "B",
+   "Banana for beer",
+   "Kamonyi",
+   9.1851,
+   9.1793
+  ],
+  [
+   "B",
+   "Banana for beer",
+   "Karongi",
+   9.3342,
+   9.1289
+  ],
+  [
+   "B",
+   "Banana for beer",
+   "Rutsiro",
+   9.1804,
+   9.2308
+  ],
+  [
+   "B",
+   "Banana for beer",
+   "Rubavu",
+   9.2294,
+   9.1202
+  ],
+  [
+   "B",
+   "Banana for beer",
+   "Ngororero",
+   9.2665,
+   9.0898
+  ],
+  [
+   "B",
+   "Banana for beer",
+   "Rusizi",
+   9.214,
+   9.1429
+  ],
+  [
+   "B",
+   "Banana for beer",
+   "Nyamasheke",
+   9.2254,
+   9.1354
+  ],
+  [
+   "B",
+   "Banana for beer",
+   "Rulindo",
+   9.2076,
+   9.1636
+  ],
+  [
+   "B",
+   "Banana for beer",
+   "Gakenke",
+   9.1519,
+   9.2246
+  ],
+  [
+   "B",
+   "Banana for beer",
+   "Musanze",
+   9.0127,
+   9.181
+  ],
+  [
+   "B",
+   "Banana for beer",
+   "Burera",
+   9.0315,
+   9.1773
+  ],
+  [
+   "B",
+   "Banana for beer",
+   "Gicumbi",
+   9.2563,
+   9.0935
+  ],
+  [
+   "B",
+   "Banana for beer",
+   "Rwamagana",
+   9.0503,
+   9.2213
+  ],
+  [
+   "B",
+   "Banana for beer",
+   "Nyagatare",
+   9.2714,
+   9.1725
+  ],
+  [
+   "B",
+   "Banana for beer",
+   "Gatsibo",
+   9.3103,
+   9.1563
+  ],
+  [
+   "B",
+   "Banana for beer",
+   "Kayonza",
+   9.0936,
+   9.2104
+  ],
+  [
+   "B",
+   "Banana for beer",
+   "Kirehe",
+   9.1873,
+   9.187
+  ],
+  [
+   "B",
+   "Banana for beer",
+   "Ngoma",
+   9.2939,
+   9.1104
+  ],
+  [
+   "B",
+   "Banana for beer",
+   "Bugesera",
+   9.2359,
+   9.1853
+  ],
+  [
+   "B",
+   "Bush bean",
+   "Nyarugenge",
+   6.3653,
+   6.3929
+  ],
+  [
+   "B",
+   "Bush bean",
+   "Gasabo",
+   6.4805,
+   6.3925
+  ],
+  [
+   "B",
+   "Bush bean",
+   "Kicukiro",
+   6.4382,
+   6.3875
+  ],
+  [
+   "B",
+   "Bush bean",
+   "Nyanza",
+   6.3594,
+   6.346
+  ],
+  [
+   "B",
+   "Bush bean",
+   "Gisagara",
+   6.3969,
+   6.3263
+  ],
+  [
+   "B",
+   "Bush bean",
+   "Nyaruguru",
+   6.2434,
+   6.3597
+  ],
+  [
+   "B",
+   "Bush bean",
+   "Huye",
+   6.2843,
+   6.3233
+  ],
+  [
+   "B",
+   "Bush bean",
+   "Nyamagabe",
+   6.1077,
+   6.3237
+  ],
+  [
+   "B",
+   "Bush bean",
+   "Ruhango",
+   6.368,
+   6.3263
+  ],
+  [
+   "B",
+   "Bush bean",
+   "Muhanga",
+   6.3981,
+   6.3769
+  ],
+  [
+   "B",
+   "Bush bean",
+   "Kamonyi",
+   6.2934,
+   6.3837
+  ],
+  [
+   "B",
+   "Bush bean",
+   "Karongi",
+   6.4422,
+   6.3492
+  ],
+  [
+   "B",
+   "Bush bean",
+   "Rutsiro",
+   6.4624,
+   6.437
+  ],
+  [
+   "B",
+   "Bush bean",
+   "Rubavu",
+   6.3801,
+   6.4754
+  ],
+  [
+   "B",
+   "Bush bean",
+   "Ngororero",
+   6.2802,
+   6.3599
+  ],
+  [
+   "B",
+   "Bush bean",
+   "Rusizi",
+   6.5947,
+   6.3731
+  ],
+  [
+   "B",
+   "Bush bean",
+   "Nyamasheke",
+   6.3682,
+   6.4121
+  ],
+  [
+   "B",
+   "Bush bean",
+   "Rulindo",
+   6.4337,
+   6.4284
+  ],
+  [
+   "B",
+   "Bush bean",
+   "Gakenke",
+   6.4918,
+   6.4341
+  ],
+  [
+   "B",
+   "Bush bean",
+   "Musanze",
+   6.6348,
+   6.4162
+  ],
+  [
+   "B",
+   "Bush bean",
+   "Burera",
+   6.3495,
+   6.4732
+  ],
+  [
+   "B",
+   "Bush bean",
+   "Gicumbi",
+   6.455,
+   6.4746
+  ],
+  [
+   "B",
+   "Bush bean",
+   "Rwamagana",
+   6.2956,
+   6.4489
+  ],
+  [
+   "B",
+   "Bush bean",
+   "Nyagatare",
+   6.6062,
+   6.3649
+  ],
+  [
+   "B",
+   "Bush bean",
+   "Gatsibo",
+   6.4294,
+   6.4154
+  ],
+  [
+   "B",
+   "Bush bean",
+   "Kayonza",
+   6.3449,
+   6.4366
+  ],
+  [
+   "B",
+   "Bush bean",
+   "Kirehe",
+   6.4467,
+   6.4111
+  ],
+  [
+   "B",
+   "Bush bean",
+   "Ngoma",
+   6.5745,
+   6.3624
+  ],
+  [
+   "B",
+   "Bush bean",
+   "Bugesera",
+   6.3896,
+   6.4147
+  ],
+  [
+   "B",
+   "Climbing bean",
+   "Gasabo",
+   6.5573,
+   6.6278
+  ],
+  [
+   "B",
+   "Climbing bean",
+   "Nyanza",
+   6.5013,
+   6.4446
+  ],
+  [
+   "B",
+   "Climbing bean",
+   "Gisagara",
+   6.7309,
+   6.4306
+  ],
+  [
+   "B",
+   "Climbing bean",
+   "Nyaruguru",
+   6.6829,
+   6.7975
+  ],
+  [
+   "B",
+   "Climbing bean",
+   "Huye",
+   6.6014,
+   6.548
+  ],
+  [
+   "B",
+   "Climbing bean",
+   "Nyamagabe",
+   6.4957,
+   6.7745
+  ],
+  [
+   "B",
+   "Climbing bean",
+   "Ruhango",
+   6.3426,
+   6.5244
+  ],
+  [
+   "B",
+   "Climbing bean",
+   "Muhanga",
+   6.5206,
+   6.7338
+  ],
+  [
+   "B",
+   "Climbing bean",
+   "Kamonyi",
+   6.277,
+   6.5988
+  ],
+  [
+   "B",
+   "Climbing bean",
+   "Karongi",
+   6.9498,
+   6.6166
+  ],
+  [
+   "B",
+   "Climbing bean",
+   "Rutsiro",
+   6.7733,
+   6.8355
+  ],
+  [
+   "B",
+   "Climbing bean",
+   "Rubavu",
+   6.7002,
+   6.9364
+  ],
+  [
+   "B",
+   "Climbing bean",
+   "Nyabihu",
+   6.936,
+   6.886
+  ],
+  [
+   "B",
+   "Climbing bean",
+   "Ngororero",
+   6.9203,
+   6.6886
+  ],
+  [
+   "B",
+   "Climbing bean",
+   "Rusizi",
+   6.8079,
+   6.5732
+  ],
+  [
+   "B",
+   "Climbing bean",
+   "Nyamasheke",
+   6.718,
+   6.6958
+  ],
+  [
+   "B",
+   "Climbing bean",
+   "Rulindo",
+   6.9038,
+   6.7996
+  ],
+  [
+   "B",
+   "Climbing bean",
+   "Gakenke",
+   6.7883,
+   6.7869
+  ],
+  [
+   "B",
+   "Climbing bean",
+   "Musanze",
+   6.9982,
+   6.8838
+  ],
+  [
+   "B",
+   "Climbing bean",
+   "Burera",
+   7.0381,
+   6.8758
+  ],
+  [
+   "B",
+   "Climbing bean",
+   "Gicumbi",
+   6.8408,
+   6.8744
+  ],
+  [
+   "B",
+   "Climbing bean",
+   "Rwamagana",
+   6.4102,
+   6.7093
+  ],
+  [
+   "B",
+   "Climbing bean",
+   "Nyagatare",
+   6.7495,
+   6.6149
+  ],
+  [
+   "B",
+   "Climbing bean",
+   "Gatsibo",
+   6.7293,
+   6.6295
+  ],
+  [
+   "B",
+   "Climbing bean",
+   "Kayonza",
+   6.8188,
+   6.6071
+  ],
+  [
+   "B",
+   "Climbing bean",
+   "Kirehe",
+   6.5606,
+   6.6717
+  ],
+  [
+   "B",
+   "Climbing bean",
+   "Ngoma",
+   6.7283,
+   6.5965
+  ],
+  [
+   "B",
+   "Pea",
+   "Nyanza",
+   6.8836,
+   6.3487
+  ],
+  [
+   "B",
+   "Pea",
+   "Nyaruguru",
+   6.689,
+   6.2925
+  ],
+  [
+   "B",
+   "Pea",
+   "Huye",
+   6.3731,
+   6.4959
+  ],
+  [
+   "B",
+   "Pea",
+   "Nyamagabe",
+   6.3395,
+   6.3608
+  ],
+  [
+   "B",
+   "Pea",
+   "Karongi",
+   6.3472,
+   6.3118
+  ],
+  [
+   "B",
+   "Pea",
+   "Rutsiro",
+   6.236,
+   6.1632
+  ],
+  [
+   "B",
+   "Pea",
+   "Rubavu",
+   6.0783,
+   6.3571
+  ],
+  [
+   "B",
+   "Pea",
+   "Nyabihu",
+   6.5255,
+   6.228
+  ],
+  [
+   "B",
+   "Pea",
+   "Ngororero",
+   6.1589,
+   6.2715
+  ],
+  [
+   "B",
+   "Pea",
+   "Rulindo",
+   6.0638,
+   6.2972
+  ],
+  [
+   "B",
+   "Pea",
+   "Gakenke",
+   6.1633,
+   6.2015
+  ],
+  [
+   "B",
+   "Pea",
+   "Musanze",
+   6.4379,
+   6.2632
+  ],
+  [
+   "B",
+   "Pea",
+   "Burera",
+   6.2289,
+   6.305
+  ],
+  [
+   "B",
+   "Pea",
+   "Gicumbi",
+   6.4197,
+   6.3549
+  ],
+  [
+   "B",
+   "Pea",
+   "Kirehe",
+   6.6107,
+   6.435
+  ],
+  [
+   "B",
+   "Groundnut",
+   "Nyanza",
+   6.0589,
+   6.1245
+  ],
+  [
+   "B",
+   "Groundnut",
+   "Gisagara",
+   5.9887,
+   6.207
+  ],
+  [
+   "B",
+   "Groundnut",
+   "Ruhango",
+   6.0357,
+   6.1186
+  ],
+  [
+   "B",
+   "Groundnut",
+   "Kamonyi",
+   6.2988,
+   6.0219
+  ],
+  [
+   "B",
+   "Groundnut",
+   "Rusizi",
+   6.4345,
+   6.0528
+  ],
+  [
+   "B",
+   "Groundnut",
+   "Nyamasheke",
+   6.128,
+   6.207
+  ],
+  [
+   "B",
+   "Groundnut",
+   "Rwamagana",
+   5.917,
+   5.9283
+  ],
+  [
+   "B",
+   "Groundnut",
+   "Nyagatare",
+   6.1646,
+   5.9534
+  ],
+  [
+   "B",
+   "Groundnut",
+   "Gatsibo",
+   5.8651,
+   5.9413
+  ],
+  [
+   "B",
+   "Groundnut",
+   "Kayonza",
+   5.8568,
+   5.9433
+  ],
+  [
+   "B",
+   "Groundnut",
+   "Kirehe",
+   5.8847,
+   5.9364
+  ],
+  [
+   "B",
+   "Groundnut",
+   "Ngoma",
+   6.1066,
+   5.8862
+  ],
+  [
+   "B",
+   "Groundnut",
+   "Bugesera",
+   6.1748,
+   5.9869
+  ],
+  [
+   "B",
+   "Soybean",
+   "Gasabo",
+   5.9389,
+   6.0701
+  ],
+  [
+   "B",
+   "Soybean",
+   "Nyanza",
+   5.9151,
+   5.9136
+  ],
+  [
+   "B",
+   "Soybean",
+   "Gisagara",
+   5.9574,
+   5.9076
+  ],
+  [
+   "B",
+   "Soybean",
+   "Nyaruguru",
+   6.0088,
+   6.1153
+  ],
+  [
+   "B",
+   "Soybean",
+   "Huye",
+   5.9288,
+   5.9229
+  ],
+  [
+   "B",
+   "Soybean",
+   "Nyamagabe",
+   6.139,
+   5.9871
+  ],
+  [
+   "B",
+   "Soybean",
+   "Ruhango",
+   5.9764,
+   5.907
+  ],
+  [
+   "B",
+   "Soybean",
+   "Muhanga",
+   6.1597,
+   5.9817
+  ],
+  [
+   "B",
+   "Soybean",
+   "Kamonyi",
+   5.8102,
+   5.962
+  ],
+  [
+   "B",
+   "Soybean",
+   "Karongi",
+   6.0278,
+   5.9713
+  ],
+  [
+   "B",
+   "Soybean",
+   "Rutsiro",
+   6.0405,
+   6.1084
+  ],
+  [
+   "B",
+   "Soybean",
+   "Rubavu",
+   6.3172,
+   6.1106
+  ],
+  [
+   "B",
+   "Soybean",
+   "Ngororero",
+   5.9962,
+   6.1047
+  ],
+  [
+   "B",
+   "Soybean",
+   "Rusizi",
+   5.9309,
+   5.9557
+  ],
+  [
+   "B",
+   "Soybean",
+   "Nyamasheke",
+   5.9738,
+   5.986
+  ],
+  [
+   "B",
+   "Soybean",
+   "Gakenke",
+   6.0924,
+   6.0561
+  ],
+  [
+   "B",
+   "Soybean",
+   "Gicumbi",
+   6.3654,
+   6.2455
+  ],
+  [
+   "B",
+   "Soybean",
+   "Rwamagana",
+   6.4292,
+   6.2724
+  ],
+  [
+   "B",
+   "Soybean",
+   "Nyagatare",
+   6.2531,
+   6.0982
+  ],
+  [
+   "B",
+   "Soybean",
+   "Gatsibo",
+   6.187,
+   6.3329
+  ],
+  [
+   "B",
+   "Soybean",
+   "Kayonza",
+   6.0091,
+   6.3774
+  ],
+  [
+   "B",
+   "Soybean",
+   "Kirehe",
+   6.8952,
+   6.1559
+  ],
+  [
+   "B",
+   "Soybean",
+   "Ngoma",
+   5.9982,
+   6.4445
+  ],
+  [
+   "B",
+   "Soybean",
+   "Bugesera",
+   5.7674,
+   6.1324
+  ]
+ ],
+ "grid": [
+  [
+   3,
+   0.0,
+   0.1526118937443212
+  ],
+  [
+   3,
+   1.0,
+   0.1493303695478903
+  ],
+  [
+   3,
+   2.0,
+   0.14454364577703693
+  ],
+  [
+   3,
+   3.0,
+   0.14689222705581229
+  ],
+  [
+   3,
+   4.0,
+   0.14733925317500565
+  ],
+  [
+   4,
+   0.0,
+   0.1457670090166179
+  ],
+  [
+   4,
+   1.0,
+   0.1423186764224772
+  ],
+  [
+   4,
+   2.0,
+   0.1444940961864619
+  ],
+  [
+   4,
+   3.0,
+   0.1451625938148276
+  ],
+  [
+   4,
+   4.0,
+   0.14422150304812853
+  ],
+  [
+   5,
+   0.0,
+   0.14430288065736185
+  ],
+  [
+   5,
+   1.0,
+   0.14309292336493068
+  ],
+  [
+   5,
+   2.0,
+   0.14226149683512784
+  ],
+  [
+   5,
+   3.0,
+   0.14222436572931282
+  ],
+  [
+   5,
+   4.0,
+   0.14393076527895235
+  ],
+  [
+   6,
+   0.0,
+   0.14451630158092674
+  ],
+  [
+   6,
+   1.0,
+   0.1446879233629696
+  ],
+  [
+   6,
+   2.0,
+   0.14258454590087669
+  ],
+  [
+   6,
+   3.0,
+   0.14284295920338608
+  ],
+  [
+   6,
+   4.0,
+   0.14458954323467463
+  ],
+  [
+   8,
+   0.0,
+   0.14459093896053274
+  ],
+  [
+   8,
+   1.0,
+   0.14499951900144148
+  ],
+  [
+   8,
+   2.0,
+   0.14211782054881883
+  ],
+  [
+   8,
+   3.0,
+   0.14239123968280662
+  ],
+  [
+   8,
+   4.0,
+   0.1430673348269243
+  ]
+ ],
+ "k_curve": [
+  [
+   1,
+   0.18407382907425002
+  ],
+  [
+   2,
+   0.15484663673092494
+  ],
+  [
+   3,
+   0.1493303695478903
+  ],
+  [
+   4,
+   0.1423186764224772
+  ],
+  [
+   5,
+   0.14309292336493068
+  ],
+  [
+   6,
+   0.1446879233629696
+  ],
+  [
+   7,
+   0.1464894790737313
+  ],
+  [
+   8,
+   0.14499951900144148
+  ],
+  [
+   9,
+   0.14454203744702868
+  ],
+  [
+   10,
+   0.1440344938390188
+  ]
+ ]
+}
